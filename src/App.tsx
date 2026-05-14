@@ -18,6 +18,7 @@ function Navigation() {
         <Link to="/">Home</Link>
         <Link to="/input-example">Example</Link>
         <Link to="/auth/register">Register</Link>
+        <Link to="/auth/login">Login</Link>
       </div>
     </nav>
   )
