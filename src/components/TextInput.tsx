@@ -1,7 +1,6 @@
-import React from 'react'
-
 type TextInputProps = {
   label?: string
+  type?: string
   value: string
   onChange: (value: string) => void
   placeholder?: string
@@ -10,6 +9,7 @@ type TextInputProps = {
 
 export default function TextInput({
   label,
+  type = 'text',
   value,
   onChange,
   placeholder,
@@ -21,6 +21,7 @@ export default function TextInput({
       <div className="text-input__row">
         <input
           className="text-input__field"
+          type={type}
           value={value}
           onChange={(e) => onChange(e.target.value)}
           placeholder={placeholder}
